@@ -51,7 +51,9 @@ Android歌词控件，支持上下拖动歌词，歌词自动换行，自定义�
 - 支持自定义属性
 
 ## 使用
-**Gradle**
+
+**Gradle (Groovy DSL)**
+
 ```
 // root project build.gradle
 allprojects {
@@ -62,8 +64,25 @@ allprojects {
 }
 
 // module build.gradle
-// "latestVersion"改为文首徽章后对应的数值
-implementation 'me.wcy:lrcview:latestVersion'
+// "latestVersion" 改为文首徽章后对应的数值
+implementation 'com.github.wangchenyan:lrcview:latestVersion'
+```
+
+**Gradle Kotlin DSL (kts)**
+
+```
+// settings.gradle.kts
+dependencyResolutionManagement {
+    ...
+    repositories {
+        ...
+        maven { url = uri("https://jitpack.io") }
+    }
+}
+
+// module build.gradle.kts
+// "latestVersion" 改为文首徽章后对应的数值
+implementation("com.github.wangchenyan:lrcview:latestVersion")
 ```
 
 ## 属性
