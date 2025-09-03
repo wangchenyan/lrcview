@@ -68,7 +68,7 @@ allprojects {
 implementation 'com.github.wangchenyan:lrcview:latestVersion'
 ```
 
-**Gradle Kotlin DSL (kts)**
+**Gradle (Kotlin DSL)**
 
 ```
 // settings.gradle.kts
